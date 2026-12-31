@@ -50,11 +50,6 @@ Artificial Intelligence and Machine Learning in Nanotechnology.
 
 NCWNN7 review article — Submitted October 2026.
 
-### 5. Generative AI and Political Cognition
-
-Generative AI and Political Cognition of Iranian Users: Political Trust, Critical Thinking, and News Resharing.
-
-Manuscript in preparation.
 
 ## GitHub Projects
 
