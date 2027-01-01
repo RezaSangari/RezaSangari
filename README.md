@@ -13,9 +13,9 @@ MSc thesis implementation combining Moth-Flame Optimization (MFO), Butterfly Opt
 
 **Current public-code benchmark (honest status):** Burgers' equation, 10 runs per algorithm, equal budget (2,000 evaluations), same seeds, mean RMSE: MFO 0.582, BOA 0.608, Hybrid MFO–BOA 0.595. The hybrid is **not** the best method at this budget, and current code does **not** reproduce the thesis-reported error. Thesis figures should not be quoted as current-code performance. See the repository README for benchmark details and limitations.
 
-## PINN Burgers' equation (comparators included)
+### [PINN Burgers Solver](https://github.com/RezaSangari/pinn-burgers-solver)
 
-Relative L2 error: PINN 5.67e-4 vs FDM 1.04e-4. The FDM baseline is more accurate and faster on this problem; no PINN superiority is claimed. No public repository for this experiment is currently available.
+Public PINN solver for Burgers' equation with a central finite-difference baseline. Relative L2 error: PINN 0.00683 vs central FDM 0.00543. The PINN was less accurate and slower; no PINN superiority is claimed.
 
 ## Manuscripts and poster
 
