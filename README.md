@@ -1,4 +1,4 @@
-# Reza Sangari Abiz
+![SciML, PINNs, MFO-BOA](https://rezasangari.github.io/images/sciml-banner.svg) # Reza Sangari Abiz
 
 ML Engineer working in Scientific Machine Learning (SciML), Physics-Informed Neural Networks (PINNs), nonlinear PDEs, and hybrid metaheuristics. Python / PyTorch.
 
