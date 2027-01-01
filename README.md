@@ -23,7 +23,7 @@ Public PINN solver for Burgers' equation with a central finite-difference baseli
 - Single-author PINN manuscript: in preparation, intended for the MedLife 2027 congress; not yet submitted and not published.
 - Nanotechnology review: **conference poster presented** at NCWNN7 (Dec 2026), not a journal paper.
 
-## Achievements<br>- Peer reviewer, European Journal of Computer Sciences and Informatics (EJCSI): reviewed 1 manuscript, certificate dated 27 Dec 2026. - Nature Focus on Peer Review certificate, 29 Dec 2026. - IAENG member #588946. - Selected certificates: Hugging Face AI Agents Excellence; Harvard CS50 AI; DataCamp Introduction to Deep Learning in PyTorch; Kaggle Machine Learning Explainability; Kaggle Intermediate Machine Learning.  ## Contact
+**Achievements:** - Peer reviewer, European Journal of Computer Sciences and Informatics (EJCSI): reviewed 1 manuscript, certificate dated 27 Dec 2026. - Nature Focus on Peer Review certificate, 29 Dec 2026. - IAENG member #588946. - Selected certificates: Hugging Face AI Agents Excellence; Harvard CS50 AI; DataCamp Introduction to Deep Learning in PyTorch; Kaggle Machine Learning Explainability; Kaggle Intermediate Machine Learning.  **Contact:**
 
 - LinkedIn: https://www.linkedin.com/in/reza-sangari-abiz/
 - Website: https://rezasangari.github.io/
