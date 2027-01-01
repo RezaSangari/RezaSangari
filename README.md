@@ -1,10 +1,10 @@
 # Reza Sangari Abiz
 
-AI researcher working on Scientific Machine Learning, Physics-Informed Neural Networks (PINNs), Soft Computing, and Metaheuristic Optimization.
+Research interests in Scientific Machine Learning, Physics-Informed Neural Networks (PINNs), Soft Computing, and Metaheuristic Optimization.
 
-**M.Sc. in Soft Computing & Artificial Intelligence** — Damghan University (2026).
+**M.Sc. in Soft Computing & Artificial Intelligence** – Damghan University (2026).
 
-**B.Sc. in Computer Science** — Birjand University of Technology.
+**B.Sc. in Computer Science** – Birjand University of Technology.
 
 ## Featured evidence
 
@@ -16,7 +16,7 @@ M.Sc. thesis implementation combining Moth-Flame Optimization (MFO), Butterfly O
 
 | Method | L-infinity error | Hybrid improvement |
 |---|---:|---:|
-| Hybrid MFO–BOA | 2.8e-4 | — |
+| Hybrid MFO–BOA | 2.8e-4 | – |
 | MFO only | 7.3e-4 | about 62% lower error |
 | BOA only | 9.1e-4 | about 69% lower error |
 
@@ -24,8 +24,8 @@ These values are thesis-reported and pending full public reproduction; see the r
 
 ## Manuscripts
 
-- **Hybrid MFO–BOA for Nonlinear PDEs** — submitted to *Engineering Applications of Artificial Intelligence* (EAAI), under review. Not yet published.
-- **PINN for Inverse Heat Conduction** — submitted to *Computer Methods in Applied Mechanics and Engineering* (CMAME), under review. Not yet published.
+- **Hybrid MFO–BOA for Nonlinear PDEs** – manuscript under review. Not yet published.
+- **PINN for Inverse Heat Conduction** – manuscript under review. Not yet published.
 
 ## Research interests
 
@@ -36,10 +36,10 @@ These values are thesis-reported and pending full public reproduction; see the r
 
 ## Other projects
 
-- **Reinforcement Learning for Portfolio Optimization** — DDPG, PPO, A2C; FinRL and Stable-Baselines3.
-- **EEG-Based Seizure Detection** — CNN-LSTM; UCI Epileptic Seizure Recognition dataset.
-- **Stock Price Prediction** — LSTM and GRU models on NSE data.
-- **Diabetes Prediction** — ensemble methods with SMOTE on the Pima Indians Diabetes dataset.
+- **Reinforcement Learning for Portfolio Optimization** – DDPG, PPO, A2C; FinRL and Stable-Baselines3.
+- **EEG-Based Seizure Detection** – CNN-LSTM; UCI Epileptic Seizure Recognition dataset.
+- **Stock Price Prediction** – LSTM and GRU models on NSE data.
+- **Diabetes Prediction** – ensemble methods with SMOTE on the Pima Indians Diabetes dataset.
 
 ## Selected honors and service
 
