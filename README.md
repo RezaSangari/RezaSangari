@@ -1,74 +1,55 @@
 # Reza Sangari Abiz
 
-AI Researcher working on Scientific Machine Learning, Physics-Informed Neural Networks (PINNs), Soft Computing, and Metaheuristic Optimization.
+AI researcher working on Scientific Machine Learning, Physics-Informed Neural Networks (PINNs), Soft Computing, and Metaheuristic Optimization.
 
-**M.Sc. in Soft Computing & Artificial Intelligence** — Damghan University (2026, Excellent, GPA 17.49/20).
+**M.Sc. in Soft Computing & Artificial Intelligence** — Damghan University (2026).
 
 **B.Sc. in Computer Science** — Birjand University of Technology.
 
-## Research Interests
+## Featured evidence
+
+### [Hybrid MFO–BOA for Nonlinear PDEs](https://github.com/RezaSangari/MFO-BOA-PDE-Solver)
+
+M.Sc. thesis implementation combining Moth-Flame Optimization (MFO), Butterfly Optimization Algorithm (BOA), and B-spline collocation for nonlinear partial differential equations (Burgers, KdV, Allen–Cahn).
+
+**Thesis-reported Burgers' equation results** (L-infinity error; lower is better):
+
+| Method | L-infinity error | Hybrid improvement |
+|---|---:|---:|
+| Hybrid MFO–BOA | 2.8e-4 | — |
+| MFO only | 7.3e-4 | about 62% lower error |
+| BOA only | 9.1e-4 | about 69% lower error |
+
+These values are thesis-reported and pending full public reproduction; see the repository README for the method, reported results, limitations, and reproducibility status.
+
+## Manuscripts
+
+- **Hybrid MFO–BOA for Nonlinear PDEs** — submitted to *Engineering Applications of Artificial Intelligence* (EAAI), under review. Not yet published.
+- **PINN for Inverse Heat Conduction** — submitted to *Computer Methods in Applied Mechanics and Engineering* (CMAME), under review. Not yet published.
+
+## Research interests
 
 - Scientific Machine Learning and Physics-Informed Neural Networks (PINNs)
 - Numerical methods for nonlinear partial differential equations
-- Metaheuristic optimization: Moth-Flame Optimization (MFO), Butterfly Optimization Algorithm (BOA), and hybrid optimization
-- AI applications in computer vision and interdisciplinary research
+- Metaheuristic optimization: MFO, BOA, and hybrid methods
+- AI applications in interdisciplinary research
 
-## Featured Research
+## Other projects
 
-### 1. Hybrid MFO–BOA for Nonlinear PDEs
+- **Reinforcement Learning for Portfolio Optimization** — DDPG, PPO, A2C; FinRL and Stable-Baselines3.
+- **EEG-Based Seizure Detection** — CNN-LSTM; UCI Epileptic Seizure Recognition dataset.
+- **Stock Price Prediction** — LSTM and GRU models on NSE data.
+- **Diabetes Prediction** — ensemble methods with SMOTE on the Pima Indians Diabetes dataset.
 
-**M.Sc. Thesis** — Damghan University (2026)
+## Selected honors and service
 
-Solving Nonlinear Partial Differential Equations Using the Hybrid Moth-Flame and Butterfly Metaheuristic Algorithm and Its Applications in Engineering Problems.
-
-The hybrid optimizer outperformed standalone MFO by 62% and BOA by 69% in Burgers' equation RMSE. Wilcoxon tests: p = 0.003 versus MFO and p = 0.001 versus BOA.
-Mean RMSE (Burgers' equation, 30 runs): Hybrid MFO–BOA 2.8e-4; standalone MFO 7.3e-4; standalone BOA 9.1e-4.
-
-**Reproducibility note:** These values are reported from the M.Sc. thesis and have not been reproduced by the current public implementation — its Burgers least-squares floor is 6.801e-02 with the default 5x5 basis (about 243× the reported hybrid RMSE of 2.8e-4), and 1.52e-02 at the largest tested 144-coefficient basis. Full details: [Reproducibility and experimental provenance](https://github.com/RezaSangari/MFO-BOA-PDE-Solver#reproducibility-and-experimental-provenance).
-
-**Code:** [MFO-BOA-PDE-Solver](https://github.com/RezaSangari/MFO-BOA-PDE-Solver)
-
-### 2. PINNs for Stiff Reaction–Diffusion Systems
-
-Current work on physics-informed neural networks tuned using a hybrid MFO–BOA optimizer.
-
-**Manuscript:** In preparation for MedLife 2027, First International Interdisciplinary Sciences Congress, Tehran.
-
-Code: repository in preparation — PINN implementation to follow.
-
-### 3. Persian Lip-Reading
-
-**Dataset:** LRW-Persian — 743 words and 414,278 clips.
-
-**Best run so far:** 35.31% TEST Top-1 (paper record: 41.09%). The paper's model was fine-tuned from a pretrained model, while this run trains from random initialization.
-
-**Dataset link:** [LRW-Persian on Hugging Face](https://huggingface.co/datasets/reza-sangari/lrw-persian-full)
-
-### 4. AI and Nanotechnology
-
-Artificial Intelligence and Machine Learning in Nanotechnology.
-
-NCWNN7 review article — Submitted October 2026.
-
-
-## GitHub Projects
-
-- [MFO-BOA-PDE-Solver](https://github.com/RezaSangari/MFO-BOA-PDE-Solver)
-
-## Professional Membership
-
-Member of IAENG — Societies of Artificial Intelligence and Computer Science.
-
-**Member ID:** 588946.
+- Invited Reviewer, *European Journal of Computer Science and Information Technology* (EJCSI), 2026.
+- Peer-review training completed, Nature Research Academy, 2026.
+- Poster presenter, ICNN 2025, University of Birjand (Certificate of Presentation, December 2025).
 
 ## Contact
 
-- **Email:** r.sangari@std.du.ac.ir
+- LinkedIn: [reza-sangari-abiz](https://www.linkedin.com/in/reza-sangari-abiz/)
+- Email: Reza.sangari.1400@gmail.com
 
-For research collaborations, research assistant opportunities, and PhD inquiries, please contact me through my professional email or LinkedIn.
-
-## Links
-
-- [LinkedIn](https://www.linkedin.com/in/reza-sangari-abiz)
-- [ORCID](https://orcid.org/0009-0001-8662-9218)
-- [LRW-Persian dataset on Hugging Face](https://huggingface.co/datasets/reza-sangari/lrw-persian-full)
+Open to research collaboration in Scientific Machine Learning, PINNs, and Soft Computing.
