@@ -1,55 +1,27 @@
 # Reza Sangari Abiz
 
-Research interests in Scientific Machine Learning, Physics-Informed Neural Networks (PINNs), Soft Computing, and Metaheuristic Optimization.
+ML Engineer working in Scientific Machine Learning (SciML), Physics-Informed Neural Networks (PINNs), nonlinear PDEs, and hybrid metaheuristics. Python / PyTorch.
 
-**M.Sc. in Soft Computing & Artificial Intelligence** – Damghan University (2026).
-
-**B.Sc. in Computer Science** – Birjand University of Technology.
+**MSc in Soft Computing & Artificial Intelligence** — Damghan University (2026).
+**BSc in Computer Science** — Birjand University of Technology (2019–2023).
 
 ## Featured evidence
 
 ### [Hybrid MFO–BOA for Nonlinear PDEs](https://github.com/RezaSangari/MFO-BOA-PDE-Solver)
 
-M.Sc. thesis implementation combining Moth-Flame Optimization (MFO), Butterfly Optimization Algorithm (BOA), and B-spline collocation for nonlinear partial differential equations (Burgers, KdV, Allen–Cahn).
+MSc thesis implementation combining Moth-Flame Optimization (MFO), Butterfly Optimization Algorithm (BOA), and B-spline collocation for nonlinear PDEs. Public, MIT-licensed, DOI-archived, with tests, CI, examples, and documented limitations.
 
-**Thesis-reported Burgers' equation results** (L-infinity error; lower is better):
+**Current public-code benchmark (honest status):** at seed 42, population 30, 200 iterations, mean L-infinity error is MFO 0.582, BOA 0.608, Hybrid MFO–BOA 0.595. The hybrid is **not** the best method at this budget, and the current code does **not** reproduce the thesis-reported error of 2.8e-4. Thesis figures were obtained under heavier, incompletely disclosed settings and should not be quoted as current-code performance. See the repository README for the full benchmark, representation-floor analysis, and limitations.
 
-| Method | L-infinity error | Hybrid improvement |
-|---|---:|---:|
-| Hybrid MFO–BOA | 2.8e-4 | – |
-| MFO only | 7.3e-4 | about 62% lower error |
-| BOA only | 9.1e-4 | about 69% lower error |
+## PINN Burgers' equation (comparators included)
 
-These values are thesis-reported and pending full public reproduction; see the repository README for the method, reported results, limitations, and reproducibility status.
+Relative L2 error: PINN 5.67e-4 vs FDM 1.04e-4. The FDM baseline is more accurate and faster on this problem; no PINN superiority is claimed. No public repository for this experiment is currently available.
 
 ## Manuscripts
 
-- **Hybrid MFO–BOA for Nonlinear PDEs** – manuscript under review. Not yet published.
-- **PINN for Inverse Heat Conduction** – manuscript under review. Not yet published.
-
-## Research interests
-
-- Scientific Machine Learning and Physics-Informed Neural Networks (PINNs)
-- Numerical methods for nonlinear partial differential equations
-- Metaheuristic optimization: MFO, BOA, and hybrid methods
-- AI applications in interdisciplinary research
-
-## Other projects
-
-- **Reinforcement Learning for Portfolio Optimization** – DDPG, PPO, A2C; FinRL and Stable-Baselines3.
-- **EEG-Based Seizure Detection** – CNN-LSTM; UCI Epileptic Seizure Recognition dataset.
-- **Stock Price Prediction** – LSTM and GRU models on NSE data.
-- **Diabetes Prediction** – ensemble methods with SMOTE on the Pima Indians Diabetes dataset.
-
-## Selected honors and service
-
-- Invited Reviewer, *European Journal of Computer Science and Information Technology* (EJCSI), 2026.
-- Peer-review training completed, Nature Research Academy, 2026.
-- Poster presenter, ICNN 2025, University of Birjand (Certificate of Presentation, December 2025).
+Manuscripts on hybrid metaheuristics for nonlinear PDEs and related SciML topics have been **submitted** for peer review. They are **not published**, and no acceptance is claimed.
 
 ## Contact
 
-- LinkedIn: [reza-sangari-abiz](https://www.linkedin.com/in/reza-sangari-abiz/)
-- Email: Reza.sangari.1400@gmail.com
-
-Open to research collaboration in Scientific Machine Learning, PINNs, and Soft Computing.
+- LinkedIn: https://www.linkedin.com/in/reza-sangari-abiz/
+- Email: rezasangari@gmail.com
