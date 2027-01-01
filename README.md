@@ -1,4 +1,4 @@
-![SciML, PINNs, MFO-BOA](https://rezasangari.github.io/images/sciml-banner.svg) **Reza Sangari Abiz
+![SciML, PINNs, MFO-BOA](https://rezasangari.github.io/images/media-generation-linkedin-banner-1584x396-prem-0-1a80c6e2-4163-446b-9444-1092194b01d1.webp) **Reza Sangari Abiz
 
 ML Engineer working in Scientific Machine Learning (SciML), Physics-Informed Neural Networks (PINNs), nonlinear PDEs, and hybrid metaheuristics. Python / PyTorch.
 
