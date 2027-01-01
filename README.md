@@ -2,7 +2,7 @@
 
 ML Engineer working in Scientific Machine Learning (SciML), Physics-Informed Neural Networks (PINNs), nonlinear PDEs, and hybrid metaheuristics. Python / PyTorch.
 
-**MSc in Soft Computing & Artificial Intelligence** — Damghan University (2026).
+**MSc in Computer Science — Soft Computing & Artificial Intelligence** — Damghan University. Thesis: "Solving nonlinear PDEs with Moth-Flame and Butterfly metaheuristic and engineering applications." Supervisors: Sajjad Rahmani and Reza Pourgholi; Advisor: Saedeh Foadian. Defense: 1405/07/06; grade: Excellent.
 **BSc in Computer Science** — Birjand University of Technology (2019–2023).
 
 ## Featured evidence
