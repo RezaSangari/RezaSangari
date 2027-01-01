@@ -9,17 +9,19 @@ ML Engineer working in Scientific Machine Learning (SciML), Physics-Informed Neu
 
 ### [Hybrid MFO–BOA for Nonlinear PDEs](https://github.com/RezaSangari/MFO-BOA-PDE-Solver)
 
-MSc thesis implementation combining Moth-Flame Optimization (MFO), Butterfly Optimization Algorithm (BOA), and B-spline collocation for nonlinear PDEs. Public, MIT-licensed, DOI-archived, with tests, CI, examples, and documented limitations.
+MSc thesis implementation combining Moth-Flame Optimization (MFO), Butterfly Optimization Algorithm (BOA), and B-spline collocation for nonlinear PDEs. Public, MIT-licensed, DOI-archived (10.5281/zenodo.21795703), with tests (`tests/`, 6 test files), passing CI, examples, and documented limitations. Repository layout: `src/`, `tests/`, `examples/`, `docs/`, `results/`, `figures/`, `thesis/`, `notebooks/`.
 
-**Current public-code benchmark (honest status):** at seed 42, population 30, 200 iterations, mean L-infinity error is MFO 0.582, BOA 0.608, Hybrid MFO–BOA 0.595. The hybrid is **not** the best method at this budget, and the current code does **not** reproduce the thesis-reported error of 2.8e-4. Thesis figures were obtained under heavier, incompletely disclosed settings and should not be quoted as current-code performance. See the repository README for the full benchmark, representation-floor analysis, and limitations.
+**Current public-code benchmark (honest status):** Burgers' equation, 10 runs per algorithm, equal budget (2,000 evaluations), same seeds, mean RMSE: MFO 0.582, BOA 0.608, Hybrid MFO–BOA 0.595. The hybrid is **not** the best method at this budget, and current code does **not** reproduce the thesis-reported error. Thesis figures should not be quoted as current-code performance. See the repository README for benchmark details and limitations.
 
 ## PINN Burgers' equation (comparators included)
 
 Relative L2 error: PINN 5.67e-4 vs FDM 1.04e-4. The FDM baseline is more accurate and faster on this problem; no PINN superiority is claimed. No public repository for this experiment is currently available.
 
-## Manuscripts
+## Manuscripts and poster
 
-Manuscripts on hybrid metaheuristics for nonlinear PDEs and related SciML topics have been **submitted** for peer review. They are **not published**, and no acceptance is claimed.
+- MFO-BOA manuscript: **submitted** (ID MMR-2607-1000), not published.
+- Single-author manuscript formerly submitted to MedLife: in preparation/revision, not published and not currently submitted.
+- Nanotechnology review: separate **conference poster** (NCWNN7), not a journal paper.
 
 ## Contact
 
