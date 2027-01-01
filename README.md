@@ -2,7 +2,7 @@
 
 ML Engineer working in Scientific Machine Learning (SciML), Physics-Informed Neural Networks (PINNs), nonlinear PDEs, and hybrid metaheuristics. Python / PyTorch.
 
-**MSc in Computer Science — Soft Computing & Artificial Intelligence** — Damghan University. Thesis: "Solving nonlinear PDEs with Moth-Flame and Butterfly metaheuristic and engineering applications." Supervisors: Sajjad Rahmani and Reza Pourgholi; Advisor: Saedeh Foadian. Defense: 1405/07/06; grade: Excellent.
+**MSc in Computer Science — Soft Computing & Artificial Intelligence** — Damghan University. Thesis: "Solving nonlinear PDEs with Moth-Flame and Butterfly metaheuristic and engineering applications." Supervisors: Sajjad Rahmani and Reza Pourgholi; Advisor: Saedeh Foadian. Defense: 1405/07/06 (Persian calendar); grade: Excellent.
 **BSc in Computer Science** — Birjand University of Technology (2019–2023).
 
 ## Featured evidence
@@ -19,11 +19,11 @@ Public PINN solver for Burgers' equation with a central finite-difference baseli
 
 ## Manuscripts and poster
 
-- MFO-BOA manuscript: **submitted** (ID MMR-2607-1000), not published.
+- MFO-BOA manuscript (Pourgholi, Rahmani, Foadian, Sangari Abiz): **submitted** Oct 2026, not published.
 - Single-author PINN manuscript: in preparation, intended for the MedLife 2027 congress; not yet submitted and not published.
 - Nanotechnology review: **conference poster presented** at NCWNN7 (Dec 2026), not a journal paper.
 
-## Contact
+## Achievements<br>- Peer reviewer, European Journal of Computer Sciences and Informatics (EJCSI): reviewed 1 manuscript, certificate dated 27 Dec 2026. - Nature Focus on Peer Review certificate, 29 Dec 2026. - IAENG member #588946. - Selected certificates: Hugging Face AI Agents Excellence; Harvard CS50 AI; DataCamp Introduction to Deep Learning in PyTorch; Kaggle Machine Learning Explainability; Kaggle Intermediate Machine Learning.  ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/reza-sangari-abiz/
 - Website: https://rezasangari.github.io/
